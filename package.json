@@ -1,0 +1,13 @@
+{
+  "name": "Jest",
+  "version": "1.0.0",
+  "description": "src/index.js",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "private": true,
+  "devDependencies": {
+    "jest": "^30.2.0"
+  }
+}
